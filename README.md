@@ -60,6 +60,8 @@ Hotel/
 
 ## OUTPUT :
 Front-page :
+
+
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/a4a25c83-20e4-4375-9a28-0a809da75cf0" />
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/a7429dae-e6a4-464c-9b83-01c241ed8e40" />
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/087d401d-fea3-43e1-bd2a-bbd51a11e437" />
