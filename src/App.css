@@ -1,0 +1,66 @@
+.carss{
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.college {
+  font-family: "Times New Roman", Times, serif;
+  color:cornflowerblue;
+  font-size: 20px;
+}
+
+
+
+
+.area{
+  font-family: "Times New Roman", Times, serif;
+  color: rgb(187, 155, 127);
+  font-size: 20px;
+}
+.toggle{
+text-align: center;
+}
+.header {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: #444;
+  padding: 15px;
+}
+.nav-item {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+.nav-item:hover {
+  color: yellow;
+}
+.nav-item.active {
+  border-bottom: 2px solid yellow;
+}
+.title {
+  text-align: center;
+  margin-top: 20px;
+}
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+.card {
+  text-align: center;
+}
+.card img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+}
